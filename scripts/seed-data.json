@@ -1,0 +1,6 @@
+[
+  { "name": "Alice Johnson", "email": "alice.johnson@email.com", "account_type": "Checking", "balance": 1250.00 },
+  { "name": "Bob Martinez", "email": "bob.martinez@email.com", "account_type": "Savings", "balance": 5400.50 },
+  { "name": "Carol Smith", "email": "carol.smith@email.com", "account_type": "Checking", "balance": 320.75 },
+  { "name": "David Lee", "email": "david.lee@email.com", "account_type": "Savings", "balance": 12000.00 }
+]

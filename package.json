@@ -1,0 +1,16 @@
+{
+  "name": "ttcu-member-api",
+  "version": "1.0.0",
+  "description": "Credit union member account REST API — portfolio project for TTCU IT Software Developer I",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/importData.js",
+    "test": "node scripts/test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1"
+  }
+}
