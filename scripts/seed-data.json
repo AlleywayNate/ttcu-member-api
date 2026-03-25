@@ -1,0 +1,12 @@
+[
+  { "first_name": "Alice",   "last_name": "Johnson",  "email": "alice.johnson@example.com",  "phone": "918-555-0101", "member_type": "checking", "status": "active" },
+  { "first_name": "Bob",     "last_name": "Martinez",  "email": "bob.martinez@example.com",   "phone": "918-555-0102", "member_type": "savings",  "status": "active" },
+  { "first_name": "Carol",   "last_name": "Lee",       "email": "carol.lee@example.com",       "phone": "918-555-0103", "member_type": "checking", "status": "active" },
+  { "first_name": "David",   "last_name": "Kim",       "email": "david.kim@example.com",       "phone": "918-555-0104", "member_type": "loan",     "status": "active" },
+  { "first_name": "Eve",     "last_name": "Patel",     "email": "eve.patel@example.com",       "phone": "918-555-0105", "member_type": "business", "status": "active" },
+  { "first_name": "Frank",   "last_name": "Torres",    "email": "frank.torres@example.com",    "phone": "918-555-0106", "member_type": "savings",  "status": "inactive" },
+  { "first_name": "Grace",   "last_name": "Ng",        "email": "grace.ng@example.com",        "phone": "918-555-0107", "member_type": "checking", "status": "active" },
+  { "first_name": "Hank",    "last_name": "Brown",     "email": "hank.brown@example.com",      "phone": "918-555-0108", "member_type": "loan",     "status": "frozen" },
+  { "first_name": "Iris",    "last_name": "Chen",      "email": "iris.chen@example.com",       "phone": "918-555-0109", "member_type": "checking", "status": "active" },
+  { "first_name": "Jack",    "last_name": "Williams",  "email": "jack.williams@example.com",   "phone": "918-555-0110", "member_type": "business", "status": "active" }
+]
